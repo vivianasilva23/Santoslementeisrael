@@ -1,0 +1,85 @@
+.contenedor{ 
+    background-color: rgb(53, 112, 38);
+    width:1024px;
+    height: auto;
+    margin:0 auto ;
+}
+.titulo{
+    background-color: rgb(243, 207, 2);
+    width:1000px;
+    height:200px; ;
+    margin:10 auto 20px;
+}
+.menu{
+    background-color: rgb(138, 41, 28);
+    width:1000px;
+    height:50px;
+    margin:0 auto 20px;
+}
+.lista{
+    list-style:none;
+    margin: 10px;;
+    padding:0;
+    justify-content: center;
+    display: flex;
+
+}
+.lista li {
+    margin:10px;
+}
+.lista li a{
+    display: block;
+    padding: 10px 50px;
+    color: rgb(72, 192, 17);
+    text-decoration: none;
+
+}
+.lista li a:hover{
+    background-color: rgb(31, 102, 131);
+    color: rgb(97, 119, 19);
+}
+.lista li a:active{
+    background-color: darkgreen;
+    color: rgb(0, 0, 0);
+}
+.bienvenido{
+    background-color: rgb(106, 197, 15);
+    width: 400px;
+    float: left;
+    height: auto;
+    margin-left:13px ;
+}
+.informacion{
+    background-color: rgb(0, 35, 231);
+    width:580px ;
+    float: right;
+    margin: right auto 900px;
+
+    
+}
+.pie{
+   background-color: rgb(247, 249, 250);
+    width: 1020px;
+    height: 120px;
+    clear: both;
+    margin: 1800px auto 20px;
+    border-style: groove;
+}
+.sustituir{
+width: 400px;
+height: 1000px;
+object-fit: fills;
+}
+.banner{
+    width: 1020px;
+    height: 120px;
+}
+video{
+    width: 580px;
+    height: 300px;
+    object-fit: fill;
+    
+}
+.titulobanner{
+    width: 1024px;
+}    
